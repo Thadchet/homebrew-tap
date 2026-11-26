@@ -1,6 +1,6 @@
 cask "kubehack" do
-  version "1.0.7"
-  sha256 "e84df746c9bb6a5555f5817cc1c7a874a7347e7bcddf354f5017d4f0fa320d39"
+  version "1.0.8"
+  sha256 "bb62e0008d8480a960c0fe6b7538190cd854ab84c6282b1edb37f3b266fe09ef"
 
   url "https://github.com/Thadchet/kubehack/releases/download/v#{version}/kubehack-macos.zip"
   name "Kubehack"
